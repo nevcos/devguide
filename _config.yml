@@ -1,0 +1,4 @@
+title: Dev Guide
+description: Working rules for AI agents and humans on software projects.
+exclude:
+  - CHANGES.md
