@@ -7,7 +7,7 @@ Working rules for AI agents and humans on software projects.
 Add this line to a project's `AGENTS.md` (or `CLAUDE.md`, or a Cursor rule):
 
 ```text
-Follow the rules at https://<host>/devguide/all.html. Rules in this file override them.
+Follow the rules at https://nevcos.github.io/devguide/all.html. Rules in this file override them.
 ```
 
 `all.html` holds every rule on one page. The pages below hold the same rules by topic.
