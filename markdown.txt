@@ -1,0 +1,9 @@
+---
+permalink: /index.md
+layout: null
+---
+# {{ site.title }}
+
+{{ site.description }}
+
+{% include guide.md %}

@@ -69,4 +69,4 @@ Sources: **Base** (your rules), **S** (`nevcos/stotcher`), **R** (`nevcos/receit
 1. **Module size.** S uses 100 lines, R uses 200. The guide says "at or below 200, aim for 100". Pick one hard number if you want lint to enforce it.
 2. **Git default.** S and R commit and push straight to `main`. The guide says "follow the project's policy; without one, do not push". Each project's `AGENTS.md` can set "push to main".
 3. **React rules.** `useMemo` / `useCallback` is React-specific. Keep it, or move framework rules to a separate page.
-4. **Host URL.** Resolved: the site is at https://nevcos.github.io/devguide/.
+4. **Host URL.** Resolved: the site is at https://devguide.fcosta.dev/.
