@@ -1,0 +1,8 @@
+---
+layout: null
+---
+# {{ site.title }}
+
+> {{ site.description }}
+
+- [Dev Guide (Markdown)]({{ site.url }}/index.md): every rule on one page.

@@ -3,7 +3,7 @@
 Add this line to a project's `AGENTS.md` (or `CLAUDE.md`, or a Cursor rule):
 
 ```text
-Follow the rules at https://devguide.fcosta.dev/index.md. Rules in this file override them.
+Follow the rules at {{ site.url }}/index.md. Rules in this file override them.
 ```
 
 ## Precedence
