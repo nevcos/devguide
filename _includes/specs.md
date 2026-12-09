@@ -2,7 +2,7 @@
 
 Specs are the source of truth for product behavior. Specs say what the product does and why. Architecture docs say where the code lives. Keep the two apart.
 
-## Workflow
+## Process
 
 - Read the matching spec before you change a feature.
 - When behavior changes, update the spec in the same change. Keep acceptance criteria, API tables, and status in sync with the code.

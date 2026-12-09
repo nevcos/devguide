@@ -9,9 +9,9 @@
 ## Git
 
 - Follow the project's branch, PR, and deploy policy in its `AGENTS.md`. Without a policy, do not push, open a PR, or deploy unless the user asks.
-- Keep each commit to one purpose. Write the message in the [Communication](communication.md) style: what changed and why.
+- Keep each commit to one purpose. Write the message in the [Communication](#communication) style: what changed and why.
 - Do not force-push to the main branch.
-- Do not commit build output (`dist/`). For secrets, see [Security and data](security.md).
+- Do not commit build output (`dist/`). For secrets, see [Security and data](#security-and-data).
 
 ## Data safety
 

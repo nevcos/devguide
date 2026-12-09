@@ -1,4 +1,7 @@
 title: Dev Guide
 description: Working rules for AI agents and humans on software projects.
+kramdown:
+  toc_levels: 1..2
 exclude:
+  - README.md
   - CHANGES.md
