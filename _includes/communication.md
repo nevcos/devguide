@@ -16,6 +16,7 @@ Use this format for every chat answer, unless the user asks for detail, a code r
 
 - Follow ASD-STE100 (Simplified Technical English): short sentences, one idea per sentence, active voice, simple words.
 - Be short and pragmatic. Do not explain basics.
+- Use progressive disclosure: give the main point first, then detail in order of need. Leave deep detail for a follow-up question or a link.
 - Say what is true or used. Do not list what is not used.
 - Say it once. Link to a statement; do not repeat it.
 - Do not use marketing words (seamless, robust, powerful, state-of-the-art). Do not write long paragraphs.
